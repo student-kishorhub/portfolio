@@ -16,9 +16,9 @@ const PROFILE = {
 
 const SKILLS = [
   { group: "Frontend", items: ["HTML", "CSS", "JavaScript", "React"] },
-  { group: "Backend", items: ["Node.js", "Express", "REST APIs", "JWT auth"] },
-  { group: "Database", items: ["MongoDB", "MySQL"] },
-  { group: "Tools", items: ["Git", "GitHub", "VS Code", "Vercel", "Postman"] },
+  { group: "Backend", items: ["Node.js and Express (learning)"] },
+  { group: "Database", items: ["MongoDB (learning)"] },
+  { group: "Tools", items: ["Git", "GitHub", "VS Code", "Vercel"] },
 ];
 
 const PROJECTS = [
