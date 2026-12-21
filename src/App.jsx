@@ -6,7 +6,7 @@ const PROFILE = {
   name: "Kishor Shahi",
   title: "Junior Full Stack Developer",
   intro:
-    Junior full stack developer and BCA student. I build web apps with React, Node.js, Express and MongoDB, and I have just launched my first full stack project with user accounts and a live database. Alongside my studies I work as an Education Officer in robotics, where I explain technical ideas in simple words. I am looking for an internship next semester where I can learn from an experienced team and ship real features.
+    "Junior full stack developer and BCA student. I build web apps with React, Node.js, Express and MongoDB, and I have just launched my first full stack project with user accounts and a live database. Alongside my studies I work as an Education Officer in robotics, where I explain technical ideas in simple words. I am looking for an internship next semester where I can learn from an experienced team and ship real features.",
   email: "kristalshahi32@gmail.com",
   phone: "9742812657",
   github: "https://github.com/student-kishorhub",
