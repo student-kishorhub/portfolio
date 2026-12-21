@@ -6,7 +6,7 @@ const PROFILE = {
   name: "Kishor Shahi",
   title: "Junior Full Stack Developer",
   intro:
-    "Junior full stack developer who enjoys solving practical problems by building web software that is clean, reliable and easy to use. I build complete applications with React on the frontend and Java Spring Boot on the backend, supported by a strong base in data structures. Alongside my BCA studies I work as an Education Officer in robotics, where I explain technical ideas in simple words. I am looking for an internship next semester where I can learn from an experienced team and ship real features.",
+    Junior full stack developer and BCA student. I build web apps with React, Node.js, Express and MongoDB, and I have just launched my first full stack project with user accounts and a live database. Alongside my studies I work as an Education Officer in robotics, where I explain technical ideas in simple words. I am looking for an internship next semester where I can learn from an experienced team and ship real features.
   email: "kristalshahi32@gmail.com",
   phone: "9742812657",
   github: "https://github.com/student-kishorhub",
@@ -16,20 +16,22 @@ const PROFILE = {
 
 const SKILLS = [
   { group: "Frontend", items: ["HTML", "CSS", "JavaScript", "React"] },
-  { group: "Backend", items: ["Node.js and Express (learning)"] },
-  { group: "Database", items: ["MongoDB (learning)"] },
-  { group: "Tools", items: ["Git", "GitHub", "VS Code", "Vercel"] },
+  { group: "Backend", items: ["Node.js", "Express", "REST APIs", "JWT authentication"] },
+  { group: "Database", items: ["MongoDB", "Mongoose"] },
+  { group: "Tools", items: ["Git", "GitHub", "VS Code", "Vercel", "Render"] },
+];
 ];
 
 const PROJECTS = [
-  {
+  {  {
     name: "Task Tracker with Login",
-    status: "In progress",
+    status: "Live",
     summary:
-      "A full stack app where people sign up, log in, and manage their own tasks. Each user only sees their own data.",
+      "A full stack task manager. People sign up and log in, and each user only sees their own tasks. Passwords are hashed and sessions use JWT tokens.",
     stack: ["React", "Node.js", "Express", "MongoDB", "JWT"],
-    live: "",
-    code: "",
+    live: "https://task-tracker-pied-phi.vercel.app",
+    code: "https://github.com/student-kishorhub/task-tracker",
+  },
   },
   {
     name: "Weather Dashboard",
