@@ -20,7 +20,6 @@ const SKILLS = [
   { group: "Database", items: ["MongoDB", "Mongoose"] },
   { group: "Tools", items: ["Git", "GitHub", "VS Code", "Vercel", "Render"] },
 ];
-];
 
 const PROJECTS = [
   {  {
