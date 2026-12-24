@@ -18,11 +18,12 @@ const SKILLS = [
   { group: "Frontend", items: ["HTML", "CSS", "JavaScript", "React"] },
   { group: "Backend", items: ["Node.js", "Express", "REST APIs", "JWT authentication"] },
   { group: "Database", items: ["MongoDB", "Mongoose"] },
-  { group: "Tools", items: ["Git", "GitHub", "VS Code", "Vercel", "Render"] },
+ 
+const PROJECTS = [
+  {  {  { group: "Tools", items: ["Git", "GitHub", "VS Code", "Vercel", "Render"] },
 ];
 
 const PROJECTS = [
-  {  {
     name: "Task Tracker with Login",
     status: "Live",
     summary:
