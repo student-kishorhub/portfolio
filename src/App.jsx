@@ -18,12 +18,11 @@ const SKILLS = [
   { group: "Frontend", items: ["HTML", "CSS", "JavaScript", "React"] },
   { group: "Backend", items: ["Node.js", "Express", "REST APIs", "JWT authentication"] },
   { group: "Database", items: ["MongoDB", "Mongoose"] },
- 
-const PROJECTS = [
-  {  {  { group: "Tools", items: ["Git", "GitHub", "VS Code", "Vercel", "Render"] },
+  { group: "Tools", items: ["Git", "GitHub", "VS Code", "Vercel", "Render"] },
 ];
 
 const PROJECTS = [
+  {
     name: "Task Tracker with Login",
     status: "Live",
     summary:
@@ -31,7 +30,6 @@ const PROJECTS = [
     stack: ["React", "Node.js", "Express", "MongoDB", "JWT"],
     live: "https://task-tracker-pied-phi.vercel.app",
     code: "https://github.com/student-kishorhub/task-tracker",
-  },
   },
   {
     name: "Weather Dashboard",
