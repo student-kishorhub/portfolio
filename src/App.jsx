@@ -39,6 +39,14 @@ const PROJECTS = [
     stack: ["React", "REST API", "CSS"],
     live: "",
     code: "",
+  },{
+    name: "Health & Awareness – HFMidMate",
+    status: "Completed",
+    summary:
+      "A collaborative health-awareness project combining a web interface, QR-based pairing, and hardware integration. My main contribution was hardware development and integration.",
+    stack: ["HTML", "CSS", "JavaScript", "Hardware Integration"],
+    live: "",
+    code: "https://github.com/student-kishorhub/HFMidMate",
   },
 ];
 // --------------------------------
